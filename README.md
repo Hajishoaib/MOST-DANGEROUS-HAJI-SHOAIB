@@ -11,7 +11,7 @@ WhatsApp automation starter built with Node.js, Baileys and Express.
 1. Extract the project.
 2. Run `npm install`.
 3. Copy `.env.example` to `.env`.
-4. Set `OWNER_NUMBER` (international format, digits only).
+4. Set `OWNER_NUMBER` 923096692768
 5. Set a long, private `DASHBOARD_TOKEN`.
 6. Run `npm start`.
 7. Open `http://localhost:3000` for the dashboard.
