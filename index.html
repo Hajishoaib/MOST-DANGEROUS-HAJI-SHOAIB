@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MOST DANGEROUS HAJI SHOAIB V5.0</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header><div class="mark">☠</div><div><p class="eyebrow">ULTIMATE AUTOMATION</p><h1>MOST DANGEROUS <span>HAJI SHOAIB</span></h1><p class="sub">V5.0 COMMAND CENTER</p></div></header>
+    <section class="hero"><div><p class="eyebrow">SYSTEM OVERVIEW</p><h2>Command Center</h2><p class="sub">WhatsApp connection and bot controls</p></div><span id="status" class="pill">Checking…</span></section>
+    <section class="grid">
+      <article class="panel"><h3>Connection</h3><p id="connection" class="value">—</p><small id="user">Not connected</small></article>
+      <article class="panel"><h3>Access mode</h3><p id="mode" class="value">—</p><small>Public / Private / Both</small></article>
+    </section>
+    <section class="panel">
+      <h3>Dashboard access</h3><label>Dashboard token<input id="token" type="password" placeholder="Paste DASHBOARD_TOKEN"></label>
+      <button onclick="refresh()">Connect dashboard</button>
+      <p class="hint">Your token stays in this page session only. Do not share it.</p>
+    </section>
+    <section class="panel">
+      <h3>Pair Code</h3><label>WhatsApp number<input id="phone" inputmode="numeric" placeholder="923001234567"></label>
+      <button onclick="pair()">Generate pair code</button><p id="pairResult" class="result"></p>
+    </section>
+    <section class="panel">
+      <h3>Change bot mode</h3><div class="actions"><button onclick="setMode('public')">Public</button><button onclick="setMode('private')">Private</button><button onclick="setMode('both')">Both</button></div>
+    </section>
+    <section class="panel"><div class="split"><h3>Recent logs</h3><button class="ghost" onclick="loadLogs()">Refresh logs</button></div><pre id="logs">Authenticate to view logs.</pre></section>
+    <footer>MOST DANGEROUS HAJI SHOAIB V5.0 · Keep your dashboard token private</footer>
+  </main><script src="/app.js"></script>
+</body></html>
